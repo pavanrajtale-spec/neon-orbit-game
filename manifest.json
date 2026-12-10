@@ -1,0 +1,18 @@
+{
+  "name": "Neon Orbit 3D \u2014 Arcade Survival",
+  "short_name": "Neon Orbit 3D",
+  "description": "Installable neon arcade survival game with dimensional spaceship visuals.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080b1b",
+  "theme_color": "#080b1b",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
